@@ -19,6 +19,7 @@ Situs ini berupa satu file HTML statis tanpa proses build, tanpa framework, dan 
 | `index.html` | Seluruh halaman: markup, styling, dan satu fungsi JavaScript (`salinAlamat()`). |
 | `dany_logo_s.jpeg` | Banner logo yang dipakai di hero section (800 × 450). |
 | `dany_logo.jpeg` | Versi resolusi penuh dari logo, saat ini belum dipakai di halaman. |
+| `favicon.jpg` | Ikon tab browser (512 × 512): siluet TV putih di atas gradasi biru sesuai warna hero. |
 
 ## Menjalankan Secara Lokal
 
